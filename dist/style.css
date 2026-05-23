@@ -1,0 +1,71 @@
+body {
+
+  font-family: Arial;
+
+  text-align: center;
+
+  padding: 20px;
+
+  background: #f2f2f2;
+
+}
+
+h1 {
+
+  color: #d40000;
+
+}
+
+#roadCard {
+
+  background: white;
+
+  padding: 30px;
+
+  margin: 20px auto;
+
+  width: 250px;
+
+  font-size: 28px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+
+}
+
+button {
+
+  width: 90px;
+
+  height: 60px;
+
+  margin: 10px;
+
+  font-size: 24px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #d40000;
+
+  color: white;
+
+}
+
+#result {
+
+  font-size: 24px;
+
+  margin-top: 20px;
+
+}
+
+#score {
+
+  font-size: 22px;
+
+  margin-top: 20px;
+
+}
